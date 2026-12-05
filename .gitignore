@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Dataset
+backend/datasets/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Database and uploaded images
+backend/*.db
+backend/uploads/
+backend/models/training_checkpoint.keras
+# Model training checkpoint
+backend/models/training_checkpoint.keras
+
+# Backup files
+*_backup.*
+*_before_checkpoint.*
+
+# Local databases and uploads
+backend/*.db
+backend/uploads/
+
+# Frontend dependencies
+frontend/node_modules/
+backend/.flask_secret_key
+backend/app_backup_before_auth.py
+
